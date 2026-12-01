@@ -1,5 +1,9 @@
 # RAG Tutorial with LangChain
 
+Pinecone --> Create a new index: medium-blogs-embeddings-index
+
+---
+
 A step-by-step tutorial demonstrating how to build a Retrieval Augmented Generation (RAG) system using LangChain, OpenAI, and Pinecone.
 
 ## Overview
