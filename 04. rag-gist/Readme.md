@@ -1,6 +1,8 @@
 # RAG Tutorial with LangChain
 
-Pinecone --> Create a new index: medium-blogs-embeddings-index
+Pinecone --> 
+Create a new index: medium-blogs-embeddings-index
+Configuration: text-embedding-3-small
 
 ---
 
